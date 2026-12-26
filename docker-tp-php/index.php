@@ -13,6 +13,7 @@ code{background:#eee;padding:.2rem}</style>
 <body>
   <h1>Mon application PHP conteneurisée avec Apache</h1>
   <p>Version applicative : <strong><?= htmlspecialchars($version) ?></strong></p>
+  <p>Nouveauté 1.1.0 : page d'accueil mise à jour.</p>
   <p>Conteneur : <code><?= htmlspecialchars($hostname) ?></code></p>
   <p>Date du serveur : <?= date("Y-m-d H:i:s") ?></p>
   <p>Version PHP : <?= phpversion() ?></p>
